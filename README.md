@@ -1,1 +1,0 @@
-# manoelroza.github.io
